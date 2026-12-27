@@ -1,0 +1,9 @@
+state.json
+handy_before.json
+ai_folder.txt
+language.txt
+update/
+__pycache__/
+.venv/
+build/
+dist/
